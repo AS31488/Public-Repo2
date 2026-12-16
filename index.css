@@ -1,0 +1,41 @@
+h1{
+    color:crimson;
+}
+
+main{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(100%,1fr));
+    gap:1rem;
+    text-align:center;
+    align-items:center;
+    font-family:"georgia,times new roman,garamond";
+    min-width:60%;
+    min-height:60%;
+}
+
+img{
+    border-radius:100px;
+}
+
+h2{
+    color:lightgray;
+    font-weight:100;
+    font-size:120%;
+    margin-top:-12px;
+}
+
+button{
+   padding:8px; 
+   background-color:lightblue;
+   border:none;
+   width:166px;
+   height:45px;
+   text-transform:uppercase;
+   cursor:pointer;
+}
+
+button:hover{
+    background-color:crimson;
+    color:white;
+    
+}   
